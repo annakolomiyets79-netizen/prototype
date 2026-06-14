@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        Object.prototype.countLetters = function (str) {
+            return str.split(" ").join("").length;
+        };
+
+        const obj = {
+            name: "Yams",
+            age: 6
+        };
+
+        const result = obj.countLetters("Hi cat Yamsik");
+        console.log(result);
+
+
+
+
+        Number.prototype.power = function (deg) {
+            return Math.pow(this, deg);
+        };
+
+        const num = 4;
+        const resultat = num.power(3);
+        console.log(resultat);
+
+
+
+
+        function converterUrl(domain) {
+            return function (url) {
+                return `http://${url}.${domain}`;
+            };
+        }
+
+        const add_com = converterUrl('com');
+        console.log(add_com('google'));
+        console.log(add_com('youtube'));
+    </script>
+</body>
+
+</html>
